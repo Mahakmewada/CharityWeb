@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+
+@theme {
+  --color-primary: #D90102;
+  --color-primary-hover: #D90102;
+
+  --color-secondary: #2563eb;
+  --color-text: #010101;
+  --color-muted: #6b7280;
+  --color-background: #ffffff;
+}
+
+@font-face {
+  font-family: 'Canela Text';
+  src: url('/fonts/canela-text/CanelaText-Thin.woff2') format('woff2'),
+       url('/fonts/canela-text/CanelaText-Light.woff2') format('woff2'),
+       url('/fonts/canela-text/CanelaText-Regular.woff2') format('woff2');
+  font-weight: 100 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Canela Text';
+  src: url('/fonts/canela-text/CanelaText-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Canela Text';
+  src: url('/fonts/canela-text/CanelaText-Bold.woff2') format('woff2'),
+       url('/fonts/canela-text/CanelaText-Black.woff2') format('woff2');
+  font-weight: 700 900;
+  font-display: swap;
+}
+
+* {
+  font-family: 'Canela Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+.mission-shape {
+  clip-path: polygon(
+    0 0,
+    88% 0,
+    100% 0,
+    80% 100%,
+    0% 100%
+  );
+
+  border-radius: 26px;
+  overflow: hidden;
+}
+
+
+.rich-text-content {
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.rich-text-content h1,
+.rich-text-content h2,
+.rich-text-content h3,
+.rich-text-content h4,
+.rich-text-content h5,
+.rich-text-content h6 {
+  color: #111827;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-top: 1.5em;
+  margin-bottom: 0.6em;
+}
+
+.rich-text-content h1 {
+  font-size: 2rem;
+}
+
+.rich-text-content h2 {
+  font-size: 1.75rem;
+}
+
+.rich-text-content h3 {
+  font-size: 1.5rem;
+}
+
+.rich-text-content p {
+  margin: 0 0 1rem;
+  color: #374151;
+}
+
+.rich-text-content ul,
+.rich-text-content ol {
+  margin: 0 0 1rem 1.5rem;
+  padding-left: 1rem;
+}
+
+.rich-text-content ul {
+  list-style: disc;
+}
+
+.rich-text-content ol {
+  list-style: decimal;
+}
+
+.rich-text-content li {
+  margin-bottom: 0.5rem;
+  color: #374151;
+}
+
+.rich-text-content a {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+.rich-text-content blockquote {
+  margin: 1.25rem 0;
+  padding: 0.75rem 1rem;
+  border-left: 4px solid #e5e7eb;
+  background: #f9fafb;
+  color: #4b5563;
+  font-style: italic;
+}
+
+.rich-text-content strong {
+  font-weight: 700;
+}
+
+.rich-text-content em {
+  font-style: italic;
+}
+
+.rich-text-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  margin: 1rem 0;
+}
+
+.rich-text-content hr {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  margin: 2rem 0;
+}
+
+.rich-text-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+}
+
+.rich-text-content table th,
+.rich-text-content table td {
+  border: 1px solid #e5e7eb;
+  padding: 0.75rem;
+  text-align: left;
+}
+
+.rich-text-content table th {
+  background: #f9fafb;
+  font-weight: 600;
+}
